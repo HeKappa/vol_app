@@ -6,7 +6,7 @@ const jwt = require("jsonwebtoken");
 
 
 const User = require("./models/userModel");
-const auth = require("./middleware/auth");
+const auth = require("../middleware/auth");
 
 
 // Curb Cores Error by adding a header here
