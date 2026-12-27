@@ -104,7 +104,7 @@ app.post("/login", (request, response) => {
               userId: user._id,
               userEmail: user.email,
             },
-            "RANDOM-TOKEN",
+            process.env.JWT_SECRET,
             { expiresIn: "24h" }
           );
 
